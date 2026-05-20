@@ -1,0 +1,18 @@
+
+input[type="text"], 
+input[type="email"], 
+input[type="number"], 
+input[type="password"] {
+    background-color: #e8f0fe; 
+    border: 2px solid #3b82f6; 
+    padding: 6px;              
+}
+
+input[type="submit"] {
+    background-color: #5c8dd6; 
+    color: white;              
+    font-weight: bold;        
+    padding: 8px 15px;        
+    border: none;              
+    cursor: pointer;           
+}
